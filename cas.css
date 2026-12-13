@@ -1,0 +1,318 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111110;
+    color: #E6E0FF;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292724;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    color: #D8CCFF;
+}
+
+.navbar p {
+    color: #AFA4E8;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+
+
+.hero {
+    text-align: center;
+    padding: 110px 20px 85px;
+}
+
+.subtitle {
+    color: #B9A5FF;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 8vw, 85px);
+    font-weight: 400;
+    margin: 20px 0;
+    color: #E5DEFF;
+}
+
+.description {
+    color: #AAA3C5;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+
+
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+
+
+.poem {
+    text-align: center;
+    padding: 60px 20px 90px;
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all 1s ease;
+}
+
+.poem.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.number {
+    color: #B9A5FF;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.poem-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 42px);
+    font-weight: 400;
+    margin: 20px 0 35px;
+    color: #D8CCFF;
+}
+
+
+
+
+.lyrics {
+    white-space: pre-line;
+    color: #C5BEDF;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2.4;
+    max-width: 600px;
+    margin: auto;
+}
+
+
+
+
+.divider {
+    width: 100%;
+    max-width: 650px;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #806b50,
+        transparent
+    );
+    margin: 55px auto 45px;
+}
+
+hr {
+    width: 100vw;
+    height: 1px;
+    border: none;
+    background: #806b50;
+    margin: 55px 0 45px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.artist-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.artist-image {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #a78a63;
+    padding: 5px;
+
+    transition: transform 5s ease;
+}
+
+.artist-image:hover {
+    transform: scale(1.08);
+}
+
+.artist-name {
+    color: #B9A5FF;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 22px;
+    text-transform: uppercase;
+}
+
+.song-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 9px;
+    color: #E0D8FF;
+}
+
+.artist-role {
+    color: #9991B5;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+
+
+
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 1px solid #292724;
+}
+
+footer p:first-child {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 4px;
+    font-size: 18px;
+    color: #D8CCFF;
+}
+
+footer span {
+    display: block;
+    color: #A9A0C5;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.copyright {
+    color: #817995;
+    font-size: 10px;
+    margin-top: 25px;
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .navbar p {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .hero {
+        padding: 85px 15px 65px;
+    }
+
+    .subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .poem {
+        padding: 45px 5px 65px;
+    }
+
+    .lyrics {
+        font-size: 13px;
+        line-height: 2.2;
+    }
+
+    .artist-image {
+        width: 125px;
+        height: 125px;
+    }
+
+    .divider {
+        margin: 40px auto;
+    }
+}
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+
+.logo:hover,
+.navbar p:hover,
+.subtitle:hover,
+.hero h1:hover,
+.description:hover,
+.number:hover,
+.poem-title:hover,
+.lyrics:hover,
+.artist-name:hover,
+.song-title:hover,
+.artist-role:hover,
+footer p:hover,
+footer span:hover,
+.copyright:hover {
+    color: #A78BFA;
+    transition: color 0.3s ease;
+    cursor: default;
+}
+
+/* EXTRA GLOW EFFECT */
+
+.hero h1:hover,
+.poem-title:hover,
+.song-title:hover {
+    color: #C4B5FD;
+    text-shadow: 0 0 12px rgba(167, 139, 250, 0.5);
+}
+
+
+
+.lyrics:hover,
+.description:hover {
+    color: #DDD6FE;
+}
